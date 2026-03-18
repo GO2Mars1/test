@@ -1,0 +1,79 @@
+# Keil 工程文件
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+
+# EIDE 配置
+.eide/
+*.yml
+
+# 编译产物与日志
+*.dep
+*.build_log.htm
+*.htm
+*.lnp
+*.sct
+
+# 编译产物（核心忽略项）
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.out
+*.d
+*.i
+*.s
+*.crf
+
+# IDE/编译器配置
+Debug/
+Release/
+*.launch
+*.cproject
+*.project
+*.settings/
+*.pydevproject
+.vscode/
+.idea/
+cmake-build-debug/
+cmake-build-release/
+
+# CubeMX生成的临时文件
+*.ioc.bak
+*.ioc.user
+MX/
+backup/
+
+# 构建目录
+build/
+obj/
+lib/
+dist/
+
+
+Drivers/CMSIS/
+Drivers/STM32F1xx_HAL_Driver/
+MDK-ARM/.cmsis/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/project.code-workspace
+*.clang-format
+
+
+# 日志/临时文件
+*.log
+*.tmp
+*.swp
+.DS_Store  # Mac系统
+Thumbs.db   # Windows系统
+
+# 不要忽略的核心文件（避免误删）
+!*.c
+!*.h
+!*.ioc  # 如果需要追踪ioc配置文件，去掉前面的#
+!README.md
+!.gitignore
